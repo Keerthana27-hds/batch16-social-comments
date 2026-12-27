@@ -1,0 +1,21 @@
+# Configuration and credentials
+config/settings.ini
+.env
+
+# Runtime output files
+output/*.csv
+output/*.json
+
+# Execution logs
+logs/*.log
+
+# Python virtual environment
+venv/
+.venv/
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Database files
+*.db
